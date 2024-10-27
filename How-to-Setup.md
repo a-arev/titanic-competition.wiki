@@ -4,7 +4,13 @@
 4. Check that the correct subscription is specified and that No storage account required is selected. Select Apply.
 5. Enter the following commands in the terminal to clone this repo: 
 ```
-rm -r azure-ml-labs -f
-git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs
+rm -r titanic-competition -f
+git clone https://github.com/a-arev/titanic-competition titanic-competition
 ``` 
 > Use `SHIFT + INSERT` to paste your copied code into the Cloud Shell.
+
+5. Enter the following commands after the repo has been cloned, to change to the folder for this lab and run the setup.sh script it contains:
+```
+cd titanic-competition
+ ./setup.sh
+```
