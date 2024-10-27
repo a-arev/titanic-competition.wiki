@@ -33,3 +33,4 @@ To use the setup files in this repo (scripts, YAML files) using the Python SDK, 
 pip uninstall azure-ai-ml
 pip install azure-ai-ml
 ```
+> Ignore any (error) messages that say that the packages were not installed.
