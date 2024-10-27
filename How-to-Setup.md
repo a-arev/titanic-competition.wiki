@@ -33,4 +33,9 @@ To use the setup files in this repo (scripts, YAML files) using the Python SDK, 
 pip uninstall azure-ai-ml
 pip install azure-ai-ml
 ```
+7. Run the following command to clone a Git repository containing notebooks, data, and other files to your workspace:
+```
+git clone https://github.com/a-arev/titanic-competition titanic-competition
+```
 > Ignore any (error) messages that say that the packages were not installed.
+8. When the command has completed, in the Files pane, click ↻ to refresh the view and verify that a new Users/your-user-name/azure-ml-labs folder has been created.
