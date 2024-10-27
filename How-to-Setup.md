@@ -1,3 +1,6 @@
-Run following commands..
-
-- give user "blob contributor" and "blob owner" roles for container
+Open 
+Run: 
+```
+rm -r azure-ml-labs -f
+git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs
+```
