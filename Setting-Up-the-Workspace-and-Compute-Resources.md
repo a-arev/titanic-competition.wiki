@@ -1,4 +1,4 @@
-# Recreate an Azure Machine Learning workspace
+# Recreating the Azure Machine Learning workspace
 
 To recreate the Azure Machine Learning workspace and compute resources, you’ll use the Azure CLI. All necessary commands are found in a Shell script for you to execute.
 
