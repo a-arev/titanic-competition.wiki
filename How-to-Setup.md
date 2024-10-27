@@ -1,4 +1,4 @@
-Open 
+Open `https://portal.azure.com/` \
 Run: 
 ```
 rm -r azure-ml-labs -f
