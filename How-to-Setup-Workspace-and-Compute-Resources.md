@@ -1,4 +1,4 @@
-# Provision an Azure Machine Learning workspace
+# Recreate an Azure Machine Learning workspace
 
 To recreate the Azure Machine Learning workspace and compute resources, you’ll use the Azure CLI. All necessary commands are found in a Shell script for you to execute.
 
@@ -19,7 +19,7 @@ cd titanic-competition
  ./setup.sh
 ```
 
-# Clone the competition materials
+# Clone the Competition Materials
 
 To use the setup files in this repo (scripts, YAML files) using the Python SDK, you’ll need to clone the lab materials into the workspace.
 
