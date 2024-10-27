@@ -16,6 +16,7 @@ git clone https://github.com/a-arev/titanic-competition titanic-competition
 5. Enter the following commands after the repo has been cloned, to change to the folder for this lab and run the setup.sh script it contains:
 ```
 cd titanic-competition
+chmod +x setup.sh
  ./setup.sh
 ```
 
