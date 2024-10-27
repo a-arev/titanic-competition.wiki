@@ -6,5 +6,6 @@
 ```
 rm -r azure-ml-labs -f
 git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs
-```\
+``` \
+
 > Use `SHIFT + INSERT` to paste your copied code into the Cloud Shell.
