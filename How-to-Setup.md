@@ -2,7 +2,7 @@
 2. Select the [>_] (Cloud Shell) button at the top of the page to the right of the search box. This opens a Cloud Shell pane at the bottom of the portal.\
 3. Select Bash if asked. The first time you open the cloud shell, you will be asked to choose the type of shell you want to use (Bash or PowerShell).\
 4. Check that the correct subscription is specified and that No storage account required is selected. Select Apply.
-5. Enter the following commands in the terminal to clone this repo: 
+5. Enter the following commands in the terminal to clone this repo: \
 ```
 rm -r azure-ml-labs -f
 git clone https://github.com/MicrosoftLearning/mslearn-azure-ml.git azure-ml-labs
