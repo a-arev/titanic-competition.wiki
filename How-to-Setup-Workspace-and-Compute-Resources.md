@@ -38,4 +38,4 @@ pip install azure-ai-ml
 git clone https://github.com/a-arev/titanic-competition titanic-competition
 ```
 > Ignore any (error) messages that say that the packages were not installed.
-8. When the command has completed, in the Files pane, click ↻ to refresh the view and verify that a new Users/your-user-name/azure-ml-labs folder has been created.
+8. When the command has completed, in the Files pane, click ↻ to refresh the view and verify that a new Users/your-user-name/titanic-competition folder has been created.
