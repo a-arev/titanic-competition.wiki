@@ -1,1 +1,1 @@
-Welcome to the Titanic Competition wiki! Here you will find information on many things such _recreating the project environment in Azure_ and _visualizing what each script in pipeline does by means of schematics_. Have fun!
+Welcome to the Titanic Competition wiki! Here you will find information on many things such _recreating the project environment in Azure_ and _[visualizing what each script in pipeline does by means of schematics](https://github.com/a-arev/titanic-competition/wiki/2.-Schematics)_. Have fun!
