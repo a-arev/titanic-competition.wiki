@@ -1,4 +1,5 @@
 Welcome to the Titanic Competition wiki! Here you will find information on many things such _[recreating the project environment in Azure](https://github.com/a-arev/titanic-competition/wiki/1.-Setting-Up-the-Workspace-and-Compute-Resources)_ and _[visualizing what each script in pipeline does by means of schematics](https://github.com/a-arev/titanic-competition/wiki/2.-Schematics)_. Take a look around. Have fun!
 
 ![titanic-sunset](https://github.com/user-attachments/assets/22a12992-a1a9-4de9-a371-3ca8a3a3e6ef)
+Photo from movie Titanic (1997).
 
