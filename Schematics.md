@@ -1,4 +1,4 @@
-Here are included the schematics for what each python script does (which are called by the _pipeline-job_ notebook). There are three steps in this pipeline which are: prep-data, train-model, and make-predictions.
+Here are included the schematics for what each python script does (which are called by the _pipeline-job_ notebook). There are three steps in this pipeline which are: _prep-data_, _train-model_, and _make-predictions_.
 
 Step 1: **_Prep-Data_** script schematic
 
